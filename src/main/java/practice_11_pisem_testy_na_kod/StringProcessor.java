@@ -1,4 +1,4 @@
-package practice_11;
+package practice_11_pisem_testy_na_kod;
 
 public class StringProcessor {
 
