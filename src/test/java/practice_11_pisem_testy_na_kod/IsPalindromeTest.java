@@ -1,4 +1,4 @@
-package practice_11;
+package practice_11_pisem_testy_na_kod;
 
 import org.junit.jupiter.api.Test;
 import org.junit.jupiter.params.ParameterizedTest;
