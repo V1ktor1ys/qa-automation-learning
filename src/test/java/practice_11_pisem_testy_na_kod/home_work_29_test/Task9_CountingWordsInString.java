@@ -1,4 +1,4 @@
-package practice_11.home_work_29_test;
+package practice_11_pisem_testy_na_kod.home_work_29_test;
 
 import org.junit.jupiter.api.Test;
 
